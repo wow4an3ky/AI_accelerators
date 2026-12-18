@@ -56,16 +56,3 @@ cmake --build build -j$(nproc)
 
 cd build
 ./demo
-cd ~
-
-
-учше
-exit
-
-
-
-
-
-q
-
-python3 scripts/plot_results.py
