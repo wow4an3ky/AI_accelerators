@@ -1,0 +1,87 @@
+/home/wsluser/gelu_results/n12288.log:Elements:  12288
+/home/wsluser/gelu_results/n12288.log:Tile size: 1024
+/home/wsluser/gelu_results/n12288.log:Elements:       12288
+/home/wsluser/gelu_results/n12288.log:Tile size:      1024
+/home/wsluser/gelu_results/n12288.log:Naive median: 1231.787274 ms
+/home/wsluser/gelu_results/n12288.log:Tiled median: 2049.738706 ms
+/home/wsluser/gelu_results/n12288.log:Max absolute error: 4.768371582031e-07
+/home/wsluser/gelu_results/n12288.log:Max relative error: 2.549452496195e-03
+/home/wsluser/gelu_results/n12288.log:RMSE:               9.951273506056e-08
+/home/wsluser/gelu_results/n12288.log:Max absolute error: 4.768371582031e-07
+/home/wsluser/gelu_results/n12288.log:Max relative error: 2.549452496195e-03
+/home/wsluser/gelu_results/n12288.log:RMSE:               9.951273506056e-08
+/home/wsluser/gelu_results/n12288.log:Naive / Tiled time ratio: 0.600948
+/home/wsluser/gelu_results/n16384.log:Elements:  16384
+/home/wsluser/gelu_results/n16384.log:Tile size: 1024
+/home/wsluser/gelu_results/n16384.log:Elements:       16384
+/home/wsluser/gelu_results/n16384.log:Tile size:      1024
+/home/wsluser/gelu_results/n16384.log:Tiled median: 2522.244507 ms
+/home/wsluser/gelu_results/n16384.log:Max absolute error: 4.870817065239e-07
+/home/wsluser/gelu_results/n16384.log:Max relative error: 2.737226582798e-03
+/home/wsluser/gelu_results/n16384.log:RMSE:               1.001993561287e-07
+/home/wsluser/gelu_results/n16385_tile1024.log:Elements:  16385
+/home/wsluser/gelu_results/n16385_tile1024.log:Tile size: 1024
+/home/wsluser/gelu_results/n16385_tile1024.log:Elements:       16385
+/home/wsluser/gelu_results/n16385_tile1024.log:Tile size:      1024
+/home/wsluser/gelu_results/n16385_tile1024.log:Tiled median: 2766.784024 ms
+/home/wsluser/gelu_results/n16385_tile1024.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n16385_tile1024.log:Max relative error: 2.659574468085e-03
+/home/wsluser/gelu_results/n16385_tile1024.log:RMSE:               1.018949964935e-07
+/home/wsluser/gelu_results/n16385_tile2048.log:Elements:  16385
+/home/wsluser/gelu_results/n16385_tile2048.log:Tile size: 2048
+/home/wsluser/gelu_results/n16385_tile2048.log:Elements:       16385
+/home/wsluser/gelu_results/n16385_tile2048.log:Tile size:      2048
+/home/wsluser/gelu_results/n16385_tile2048.log:Tiled median: 2035.171978 ms
+/home/wsluser/gelu_results/n16385_tile2048.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n16385_tile2048.log:Max relative error: 2.659574468085e-03
+/home/wsluser/gelu_results/n16385_tile2048.log:RMSE:               1.018949964935e-07
+/home/wsluser/gelu_results/n16385_tile256.log:Elements:  16385
+/home/wsluser/gelu_results/n16385_tile256.log:Tile size: 256
+/home/wsluser/gelu_results/n16385_tile256.log:Elements:       16385
+/home/wsluser/gelu_results/n16385_tile256.log:Tile size:      256
+/home/wsluser/gelu_results/n16385_tile256.log:Tiled median: 6931.815221 ms
+/home/wsluser/gelu_results/n16385_tile256.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n16385_tile256.log:Max relative error: 2.659574468085e-03
+/home/wsluser/gelu_results/n16385_tile256.log:RMSE:               1.018949964935e-07
+/home/wsluser/gelu_results/n16385_tile4096.log:Elements:  16385
+/home/wsluser/gelu_results/n16385_tile4096.log:Tile size: 4096
+/home/wsluser/gelu_results/n16385_tile4096.log:Elements:       16385
+/home/wsluser/gelu_results/n16385_tile4096.log:Tile size:      4096
+/home/wsluser/gelu_results/n16385_tile4096.log:Tiled median: 1633.730750 ms
+/home/wsluser/gelu_results/n16385_tile4096.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n16385_tile4096.log:Max relative error: 2.659574468085e-03
+/home/wsluser/gelu_results/n16385_tile4096.log:RMSE:               1.018949964935e-07
+/home/wsluser/gelu_results/n16385_tile512.log:Elements:  16385
+/home/wsluser/gelu_results/n16385_tile512.log:Tile size: 512
+/home/wsluser/gelu_results/n16385_tile512.log:Elements:       16385
+/home/wsluser/gelu_results/n16385_tile512.log:Tile size:      512
+/home/wsluser/gelu_results/n16385_tile512.log:Tiled median: 4219.148816 ms
+/home/wsluser/gelu_results/n16385_tile512.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n16385_tile512.log:Max relative error: 2.659574468085e-03
+/home/wsluser/gelu_results/n16385_tile512.log:RMSE:               1.018949964935e-07
+/home/wsluser/gelu_results/n4096.log:Elements:  4096
+/home/wsluser/gelu_results/n4096.log:Tile size: 1024
+/home/wsluser/gelu_results/n4096.log:Elements:       4096
+/home/wsluser/gelu_results/n4096.log:Tile size:      1024
+/home/wsluser/gelu_results/n4096.log:Naive median: 428.481377 ms
+/home/wsluser/gelu_results/n4096.log:Tiled median: 683.977416 ms
+/home/wsluser/gelu_results/n4096.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n4096.log:Max relative error: 3.337717455175e-03
+/home/wsluser/gelu_results/n4096.log:RMSE:               1.007015090204e-07
+/home/wsluser/gelu_results/n4096.log:Max absolute error: 7.152557373047e-07
+/home/wsluser/gelu_results/n4096.log:Max relative error: 3.337717455175e-03
+/home/wsluser/gelu_results/n4096.log:RMSE:               1.007015090204e-07
+/home/wsluser/gelu_results/n4096.log:Naive / Tiled time ratio: 0.626455
+/home/wsluser/gelu_results/n8192.log:Elements:  8192
+/home/wsluser/gelu_results/n8192.log:Tile size: 1024
+/home/wsluser/gelu_results/n8192.log:Elements:       8192
+/home/wsluser/gelu_results/n8192.log:Tile size:      1024
+/home/wsluser/gelu_results/n8192.log:Naive median: 754.010149 ms
+/home/wsluser/gelu_results/n8192.log:Tiled median: 1372.672485 ms
+/home/wsluser/gelu_results/n8192.log:Max absolute error: 5.921174306422e-07
+/home/wsluser/gelu_results/n8192.log:Max relative error: 4.208757691404e-03
+/home/wsluser/gelu_results/n8192.log:RMSE:               9.803530224769e-08
+/home/wsluser/gelu_results/n8192.log:Max absolute error: 5.921174306422e-07
+/home/wsluser/gelu_results/n8192.log:Max relative error: 4.208757691404e-03
+/home/wsluser/gelu_results/n8192.log:RMSE:               9.803530224769e-08
+/home/wsluser/gelu_results/n8192.log:Naive / Tiled time ratio: 0.549301

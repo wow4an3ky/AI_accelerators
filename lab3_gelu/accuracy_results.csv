@@ -1,0 +1,6 @@
+N,variant,max_abs,max_rel,rmse
+4096,Naive+Tiled,7.15e-7,3.34e-3,1.01e-7
+8192,Naive+Tiled,5.92e-7,4.21e-3,9.80e-8
+12288,Naive+Tiled,4.77e-7,2.55e-3,9.95e-8
+16384,Tiled,4.87e-7,2.74e-3,1.00e-7
+16385,Tiled,7.15e-7,2.66e-3,1.02e-7

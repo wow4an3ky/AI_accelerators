@@ -1,0 +1,129 @@
+========================================
+          GELU ASCEND C EXPERIMENT
+========================================
+Elements:  4096
+Tile size: 1024
+Data size: 16384 bytes
+Naive enabled: YES
+[INFO] Config file is found, path is /usr/local/Ascend/cann-9.2.0/x86_64-linux/simulator/dav_2201/lib/config_stars.json.
+[FuncCache]: size:0x20000, line_size:128, way_num:16, line_num:1024, idx_num:64
+             idx_lsb:7, idx_mask:0x3f, tag_lsb:13, tag_mask:0xffffffffffffffff, ofst_mask:0x7f
+
+[TmSim]: Run in serial mode.
+[INFO] AicWrapper attach AIC 0, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 1, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 2, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 3, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 4, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 5, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 6, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 7, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 8, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 9, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 10, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 11, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 12, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 13, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 14, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 15, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 16, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 17, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 18, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 19, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 20, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 21, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 22, num_vec_core=2, num_subcore=3
+[INFO] AicWrapper attach AIC 23, num_vec_core=2, num_subcore=3
+[INFO] Chip 0 AIC / Scheduler / Soc periods: 200.0000 / 200.0000 / 105.0000
+[INFO] chip 0 die 0 device created
+================================================================================
+>>>>                                                                        
+>>>>                             " PEM MODEL "                                
+>>>>             Total no. of 1 chip(s) Model Init Success!                
+>>>>                                                                        
+================================================================================
+[INFO] Model Start Time: 2026-12-18 14:15:52
+[DRVSTUB_LOG] driver_api.c:521 sendSwapBuf:swapbuf_base_addr:10000000
+[DRVSTUB_LOG] driver_api.c:522 sendSwapBuf:sq:0 swapbuf_addr:10000000
+[DRVSTUB_LOG] driver_api.c:521 sendSwapBuf:swapbuf_base_addr:10000000
+[DRVSTUB_LOG] driver_api.c:522 sendSwapBuf:sq:1 swapbuf_addr:10000040
+[DRVSTUB_LOG] driver_api.c:521 sendSwapBuf:swapbuf_base_addr:10000000
+[DRVSTUB_LOG] driver_api.c:522 sendSwapBuf:sq:2 swapbuf_addr:10000080
+
+Warmup runs: 3
+Measured runs: 11
+
+========== EXPERIMENT PARAMETERS ==========
+Elements:       4096
+Tile size:      1024
+Input size:     16384 bytes
+Warmup runs:    3
+Measured runs:  11
+
+========== NAIVE TIMINGS ==========
+Sorted run  1: 425.021500 ms
+Sorted run  2: 426.318314 ms
+Sorted run  3: 426.400917 ms
+Sorted run  4: 427.530927 ms
+Sorted run  5: 428.422625 ms
+Sorted run  6: 428.481377 ms
+Sorted run  7: 430.227628 ms
+Sorted run  8: 432.399477 ms
+Sorted run  9: 434.297000 ms
+Sorted run 10: 442.273882 ms
+Sorted run 11: 443.042255 ms
+Naive median: 428.481377 ms
+
+========== TILED TIMINGS ==========
+Sorted run  1: 668.878078 ms
+Sorted run  2: 669.067868 ms
+Sorted run  3: 676.984538 ms
+Sorted run  4: 677.652766 ms
+Sorted run  5: 678.404729 ms
+Sorted run  6: 683.977416 ms
+Sorted run  7: 689.443207 ms
+Sorted run  8: 692.848189 ms
+Sorted run  9: 700.816350 ms
+Sorted run 10: 704.612310 ms
+Sorted run 11: 722.591422 ms
+Tiled median: 683.977416 ms
+
+========== NAIVE ACCURACY ==========
+Max absolute error: 7.152557373047e-07
+Max relative error: 3.337717455175e-03
+RMSE:               1.007015090204e-07
+Max error index:    4053
+Input at max error: 3.91794872
+CPU reference:      3.917773723602
+Ascend C output:    3.917773008347
+
+========== TILED ACCURACY ==========
+Max absolute error: 7.152557373047e-07
+Max relative error: 3.337717455175e-03
+RMSE:               1.007015090204e-07
+Max error index:    4053
+Input at max error: 3.91794872
+CPU reference:      3.917773723602
+Ascend C output:    3.917773008347
+
+========== NAIVE VS TILED ==========
+Max output difference: 0.000000000000e+00
+Naive / Tiled time ratio: 0.626455
+
+========== FIRST 10 RESULTS ==========
+x = -4.00000 | Tiled =  -0.00012660 | CPU =  -0.00012672 | Naive =  -0.00012660
+x = -3.99805 | Tiled =  -0.00012773 | CPU =  -0.00012773 | Naive =  -0.00012773
+x = -3.99609 | Tiled =  -0.00012886 | CPU =  -0.00012862 | Naive =  -0.00012886
+x = -3.99414 | Tiled =  -0.00012975 | CPU =  -0.00012963 | Naive =  -0.00012975
+x = -3.99219 | Tiled =  -0.00013076 | CPU =  -0.00013064 | Naive =  -0.00013076
+x = -3.99023 | Tiled =  -0.00013164 | CPU =  -0.00013164 | Naive =  -0.00013164
+x = -3.98828 | Tiled =  -0.00013289 | CPU =  -0.00013277 | Naive =  -0.00013289
+x = -3.98632 | Tiled =  -0.00013353 | CPU =  -0.00013377 | Naive =  -0.00013353
+x = -3.98437 | Tiled =  -0.00013489 | CPU =  -0.00013477 | Naive =  -0.00013489
+x = -3.98242 | Tiled =  -0.00013589 | CPU =  -0.00013589 | Naive =  -0.00013589
+[INFO] Model Stop Time: 2026-12-18 14:16:08
+Model RUN TIME: 15744.6 ms
+[INFO] Total tick: 166875
+[INFO] Model stopped successfully.
+
+========== TEST FINISHED ==========
